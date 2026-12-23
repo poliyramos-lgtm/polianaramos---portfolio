@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Poliana Cristina Ramos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@900&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Menu Fixo Superior -->
+    <header class="top-navbar">
+        <div class="nav-spacer"></div>
+
+        <nav class="nav-links" aria-label="Navegação principal">
+            <a href="#home" data-i18n="navHome">Home</a>
+            <a href="#about" data-i18n="navAbout">About Me</a>
+            <a href="#projects" data-i18n="navProjects">Projects</a>
+            <a href="#skills" data-i18n="navSkills">Skills</a>
+            <a href="#experience" data-i18n="navExperience">Experience</a>
+            <a href="#certifications" data-i18n="navCertifications">Certifications</a>
+            <a href="#contact" data-i18n="navContact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+            <button type="button" class="nav-action-btn" id="langToggle">PT-BR</button>
+            <a href="documents/resume-poliana-ramos-EN.pdf" id="cvDownloadLink" download="resume-poliana-ramos-EN.pdf" class="nav-action-btn" data-i18n="navCv">Download CV</a>
+        </div>
+    </header>
+
+    <main class="page-wrapper">
+        <!-- Seção 1: Home -->
+        <section class="canvas hero-section" id="home">
+            <!-- Ícones SVG Flutuando na Home -->
+            <div class="floating-icons-layer" aria-hidden="true">
+                <div class="float-icon icon-vscode" data-label="VS Code">
+                    <img src="assets/icons/visual-studio-code.svg" alt="VS Code">
+                </div>
+                <div class="float-icon icon-html" data-label="HTML5">
+                    <img src="assets/icons/html5.svg" alt="HTML5">
+                </div>
+                <div class="float-icon icon-photoshop" data-label="Photoshop">
+                    <img src="assets/icons/photoshop.svg" alt="Photoshop">
+                </div>
+                <div class="float-icon icon-figma" data-label="Figma">
+                    <img src="assets/icons/figma.svg" alt="Figma">
+                </div>
+                <div class="float-icon icon-canva" data-label="Canva">
+                    <img src="assets/icons/canva.svg" alt="Canva">
+                </div>
+                <div class="float-icon icon-capcut" data-label="CapCut">
+                    <img src="assets/icons/capcut.svg" alt="CapCut">
+                </div>
+            </div>
+
+            <div class="hero-frame">
+                <div class="handle top-left"></div>
+                <div class="handle bottom-right"></div>
+
+                <h1 class="hero-title">
+                    <span>PORT</span>
+                    <span>FOLIO</span>
+                </h1>
+
+                <!-- Card Flutuante Superior Direito -->
+                <div class="floating-menu" aria-hidden="true">
+                    <div class="menu-item active">
+                        <span class="check-icon"><i data-lucide="check"></i></span>
+                        <span class="item-icon"><i data-lucide="megaphone"></i></span>
+                        <span class="item-label" data-i18n="cardSocial">Social Media</span>
+                        <span class="shortcut">V</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="check-icon"></span>
+                        <span class="item-icon"><i data-lucide="code-2"></i></span>
+                        <span class="item-label" data-i18n="cardWeb">Web Development</span>
+                        <span class="shortcut">H</span>
+                    </div>
+                    <div class="menu-item">
+                        <span class="check-icon"></span>
+                        <span class="item-icon"><i data-lucide="type"></i></span>
+                        <span class="item-label" data-i18n="cardUi">UI Design</span>
+                        <span class="shortcut">K</span>
+                    </div>
+                </div>
+
+                <!-- Card Inferior Esquerdo - 2026 Edition -->
+                <div class="edition-card" aria-hidden="true">
+                    <div class="edition-header" data-i18n="edition">2026 Edition</div>
+                    <div class="edition-actions">
+                        <div class="left-icons">
+                            <span class="icon-btn"><i data-lucide="history"></i></span>
+                            <span class="icon-btn"><i data-lucide="settings"></i></span>
+                            <span class="icon-btn"><i data-lucide="plus-square"></i></span>
+                        </div>
+                        <span class="submit-btn">
+                            <i data-lucide="chevron-up"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Cursor Flutuante -->
+                <div class="cursor-tag">
+                    <svg class="cursor-arrow" width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M5.5 3.21V20.8C5.5 21.45 6.27 21.79 6.75 21.35L11.44 17.07C11.66 16.87 11.95 16.76 12.25 16.76H18.92C19.58 16.76 19.91 15.96 19.44 15.5L6.52 2.71C6.06 2.26 5.5 2.58 5.5 3.21Z" fill="#52c41a"/>
+                    </svg>
+                    <div class="name-badge">Poliana Cristina Ramos</div>
+                </div>
+            </div>
+
+            <!-- Barra de Ferramentas abaixo do título central -->
+            <div class="toolbar-dock">
+                <button class="tool-btn active" title="Selecionar (V)">
+                    <i data-lucide="mouse-pointer-2"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Frame (F)">
+                    <i data-lucide="hash"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Formas (R)">
+                    <i data-lucide="square"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Caneta (P)">
+                    <i data-lucide="pen-tool"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Texto (T)">
+                    <i data-lucide="type"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Código">
+                    <i data-lucide="braces"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Comentários">
+                    <i data-lucide="message-circle"></i>
+                    <i data-lucide="chevron-down" class="chevron"></i>
+                </button>
+                <button class="tool-btn" title="Plugins">
+                    <i data-lucide="layout-grid"></i>
+                </button>
+
+                <div class="divider"></div>
+
+                <div class="mode-switch">
+                    <button class="mode-btn" title="Draw"><i data-lucide="scribble"></i></button>
+                    <button class="mode-btn active" title="Design"><i data-lucide="layout-dashboard"></i></button>
+                    <button class="mode-btn" title="Motion"><i data-lucide="sparkles"></i></button>
+                    <button class="mode-btn" title="Dev Mode"><i data-lucide="code"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 2: About Me -->
+        <section class="content-section" id="about">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="aboutKicker">profile &amp; goal</span>
+                <h2 class="section-title" data-i18n="aboutTitle">About Me</h2>
+                <div class="two-col-grid">
+                    <article class="dark-card">
+                        <h3 data-i18n="summaryTitle">Professional Summary</h3>
+                        <p data-i18n="summaryP1">IT professional with experience in a corporate environment, digital solutions development, and data analytics, working on projects using Palantir Foundry and web development technologies.</p>
+                        <p data-i18n="summaryP2">Knowledge of Python, SQL, React, JavaScript, HTML, and CSS, focused on building technological solutions, interface development, data manipulation, process automation, and system integration.</p>
+                        <p data-i18n="summaryP3">Experience developing and structuring enterprise solutions, including interactive applications, dashboards, data organization, and tools aimed at process optimization.</p>
+                        <p data-i18n="summaryP4">Analytical profile, quick learner, logical reasoning, and interest in software development, application architecture, and Full Stack solutions.</p>
+                    </article>
+                    <article class="dark-card">
+                        <h3 data-i18n="goalTitle">Career Goal</h3>
+                        <p data-i18n="goalText">Work in Web Development, Full Stack Development, and Palantir Foundry Solutions, contributing to the development of applications, systems, and data-driven technological solutions.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 3: Projects -->
+        <section class="content-section" id="projects">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="projectsKicker">selected work</span>
+                <h2 class="section-title" data-i18n="projectsTitle">Projects</h2>
+                <div class="three-col-grid">
+                    <article class="dark-card">
+                        <span class="card-tag">Palantir Foundry · UI &amp; Data</span>
+                        <h3>AURA Kaizen</h3>
+                        <p data-i18n="proj1Desc">Documentation and machine management solution built on Palantir Foundry, structuring technical sheets, documents, interactive parts catalogs, cards, and forms.</p>
+                    </article>
+                    <article class="dark-card">
+                        <span class="card-tag">Palantir Foundry · BI &amp; AI</span>
+                        <h3>Analytics Hub</h3>
+                        <p data-i18n="proj2Desc">Centralized hub for indicator visualization, regional and executive dashboards, and exploration of AI capabilities applied to data analytics.</p>
+                    </article>
+                    <article class="dark-card">
+                        <span class="card-tag">HTML5 · CSS3 · JS · Node.js</span>
+                        <h3>Visitor Log</h3>
+                        <p data-i18n="proj3Desc">Corporate web application for visitor management and access control, featuring interactive forms, Node.js backend logic, and structured record storage.</p>
+                    </article>
+                </div>
+
+                <!-- Design Gallery -->
+                <div class="gallery-block">
+                    <span class="gallery-kicker" data-i18n="galleryKicker">CREATIVE FOCUS</span>
+                    <h3 class="gallery-title" data-i18n="galleryTitle">Design Gallery</h3>
+                    <p class="gallery-subtitle" data-i18n="gallerySubtitle">A selection of Instagram posts created for PASCOM, designed in Figma and Canva.</p>
+
+                    <div class="gallery-grid">
+                        <figure class="gallery-card">
+                            <img src="assets/images/post1.webp" alt="Post 1 - PASCOM">
+                            <figcaption>PASCOM · Figma</figcaption>
+                        </figure>
+
+                        <figure class="gallery-card">
+                            <img src="assets/images/post2.webp" alt="Post 2 - PASCOM">
+                            <figcaption>PASCOM · Canva</figcaption>
+                        </figure>
+
+                        <figure class="gallery-card">
+                            <img src="assets/images/post3.webp" alt="Post 3 - PASCOM">
+                            <figcaption>PASCOM · Figma</figcaption>
+                        </figure>
+
+                        <figure class="gallery-card">
+                            <img src="assets/images/post4.webp" alt="Post 4 - PASCOM">
+                            <figcaption>PASCOM · Canva</figcaption>
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 4: Skills -->
+        <section class="content-section" id="skills">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="skillsKicker">tech stack</span>
+                <h2 class="section-title" data-i18n="skillsTitle">Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-tile" data-label="Python"><img src="assets/icons/python.svg" alt="Python"></div>
+                    <div class="skill-tile" data-label="JavaScript"><img src="assets/icons/javascript.svg" alt="JavaScript"></div>
+                    <div class="skill-tile" data-label="HTML5"><img src="assets/icons/html5.svg" alt="HTML5"></div>
+                    <div class="skill-tile" data-label="CSS3"><img src="assets/icons/css.svg" alt="CSS3"></div>
+                    <div class="skill-tile" data-label="React"><img src="assets/icons/react.svg" alt="React"></div>
+                    <div class="skill-tile" data-label="Node.js"><img src="assets/icons/nodedotjs.svg" alt="Node.js"></div>
+                    <div class="skill-tile" data-label="Palantir Foundry"><img src="assets/icons/palantir.svg" alt="Palantir Foundry" class="white-svg"></div>
+                    <div class="skill-tile" data-label="Figma"><img src="assets/icons/figma.svg" alt="Figma"></div>
+                    <div class="skill-tile" data-label="VS Code"><img src="assets/icons/visual-studio-code.svg" alt="VS Code"></div>
+                    <div class="skill-tile" data-label="Canva"><img src="assets/icons/canva.svg" alt="Canva"></div>
+                    <div class="skill-tile" data-label="CapCut"><img src="assets/icons/capcut.svg" alt="CapCut" class="invert-icon"></div>
+                    <div class="skill-tile" data-label="Photoshop"><img src="assets/icons/photoshop.svg" alt="Photoshop"></div>
+                    <div class="skill-tile" data-label="Illustrator"><img src="assets/icons/illustrator.svg" alt="Illustrator"></div>
+                    <div class="skill-tile" data-label="GitHub"><img src="assets/icons/github.svg" alt="GitHub" class="white-svg"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 5: Experience -->
+        <section class="content-section" id="experience">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="expKicker">work history</span>
+                <h2 class="section-title" data-i18n="expTitle">Experience</h2>
+                <div class="two-col-grid">
+                    <article class="dark-card">
+                        <span class="card-tag" data-i18n="exp1Tag">INSI · Current</span>
+                        <h3 data-i18n="exp1Title">Data Analyst</h3>
+                        <p data-i18n="exp1Desc">Building enterprise solutions and business logic on Palantir Foundry, developing custom React.js/HTML5/CSS3/JS widgets, integrating frontend and backend resources, writing SQL queries, and automating routines with Python.</p>
+                    </article>
+                    <article class="dark-card">
+                        <span class="card-tag">Lear Corporation · 02/2025 - 07/2026</span>
+                        <h3 data-i18n="exp2Title">Internship</h3>
+                        <p data-i18n="exp2Desc">Built internal process-optimization tools and applications on Palantir Foundry, created interactive UI components, and contributed to data analytics and dashboard projects.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 6: Certifications -->
+        <section class="content-section" id="certifications">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="certKicker">continuous learning</span>
+                <h2 class="section-title" data-i18n="certTitle">Certifications</h2>
+                <div class="two-col-grid">
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <span class="cert-icon"><i data-lucide="award"></i></span>
+                            <span class="cert-badge" data-i18n="badgeDegree">ASSOCIATE DEGREE</span>
+                        </div>
+                        <h3 data-i18n="cert1Title">Analysis and Systems Development</h3>
+                        <div class="cert-meta">
+                            <span>Centro Universitário Leonardo da Vinci</span>
+                            <span class="cert-year">2025</span>
+                        </div>
+                        <div class="cert-status" data-i18n="statusProgress">● IN PROGRESS</div>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <span class="cert-icon"><i data-lucide="award"></i></span>
+                            <span class="cert-badge" data-i18n="badgeLang">LANGUAGE</span>
+                        </div>
+                        <h3 data-i18n="cert2Title">English B2</h3>
+                        <div class="cert-meta">
+                            <span>Colégio Britânico</span>
+                        </div>
+                        <div class="cert-status" data-i18n="statusCertified">● CERTIFIED</div>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <span class="cert-icon"><i data-lucide="award"></i></span>
+                            <span class="cert-badge" data-i18n="badgeTech">TECHNICAL</span>
+                        </div>
+                        <h3 data-i18n="cert3Title">Robotics &amp; Arduino</h3>
+                        <div class="cert-meta">
+                            <span>CódigoKid</span>
+                            <span class="cert-year">2024</span>
+                        </div>
+                        <div class="cert-status" data-i18n="statusCertified">● CERTIFIED</div>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <span class="cert-icon"><i data-lucide="award"></i></span>
+                            <span class="cert-badge" data-i18n="badgeTech">TECHNICAL</span>
+                        </div>
+                        <h3 data-i18n="cert4Title">Graphic Design</h3>
+                        <div class="cert-meta">
+                            <span>FIAP</span>
+                            <span class="cert-year">2025</span>
+                        </div>
+                        <div class="cert-status" data-i18n="statusCertified">● CERTIFIED</div>
+                    </article>
+
+                    <article class="cert-card">
+                        <div class="cert-top">
+                            <span class="cert-icon"><i data-lucide="award"></i></span>
+                            <span class="cert-badge" data-i18n="badgeTech">TECHNICAL</span>
+                        </div>
+                        <h3>Power BI</h3>
+                        <div class="cert-meta">
+                            <span>&nbsp;</span>
+                        </div>
+                        <div class="cert-status" data-i18n="statusCertified">● CERTIFIED</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção 7: Contact -->
+        <section class="content-section" id="contact">
+            <div class="section-container">
+                <span class="section-kicker" data-i18n="contactKicker">get in touch</span>
+                <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
+                <div class="dark-card contact-card">
+                    <h3>Poliana Cristina Ramos</h3>
+                    <p class="contact-location" data-i18n="contactLocation">Caçapava, São Paulo · Brazil</p>
+                    <ul class="contact-list">
+                        <li><strong>Email:</strong> <a href="mailto:ramospoliana00@gmail.com">ramospoliana00@gmail.com</a></li>
+                        <li><strong data-i18n="contactPhoneLabel">Phone:</strong> <a href="tel:+5512991668750">+55 (12) 99166-8750</a></li>
+                        <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/poliana-ramos-80ab63254" target="_blank" rel="noopener noreferrer">linkedin.com/in/poliana-ramos-80ab63254</a></li>
+                        <li><strong>GitHub:</strong> <a href="https://github.com/poliyramos-lgtm" target="_blank" rel="noopener noreferrer">github.com/poliyramos-lgtm</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
