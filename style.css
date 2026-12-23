@@ -28,27 +28,26 @@ body {
     user-select: none;
 }
 
-/* Menu Fixo Superior no mesmo azul do fundo */
+/* Menu Fixo Superior */
 .top-navbar {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 64px;
-    padding: 0 24px;
+    padding: 0 40px;
     background-color: var(--bg-blue);
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    gap: 16px;
     z-index: 100;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 28px;
 }
 
 .nav-links a,
@@ -74,7 +73,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 16px;
+    gap: 24px;
 }
 
 /* Fundo em Grid (Blueprint) em toda a página */
@@ -90,8 +89,8 @@ body {
     position: relative;
     width: 100%;
     min-height: 100vh;
-    padding-top: 104px;
-    padding-bottom: 64px;
+    padding-top: 118px;
+    padding-bottom: 80px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -102,8 +101,8 @@ body {
 .hero-frame {
     position: relative;
     border: 3px dashed var(--text-white);
-    padding: 46px 76px;
-    margin-bottom: 12px;
+    padding: 50px 80px;
+    margin-bottom: 16px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -143,13 +142,13 @@ body {
 /* Card Flutuante Superior Direito */
 .floating-menu {
     position: absolute;
-    top: -62px;
+    top: -68px;
     right: -65px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 12px;
-    padding: 8px 12px;
-    width: 265px;
+    padding: 8px;
+    width: 250px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
     z-index: 10;
     pointer-events: none;
@@ -198,8 +197,8 @@ body {
 /* Card Inferior Esquerdo - 2026 Edition */
 .edition-card {
     position: absolute;
-    bottom: -24px;
-    left: -40px;
+    bottom: -35px;
+    left: -55px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 12px;
@@ -257,8 +256,8 @@ body {
 /* Cursor Multiplayer Flutuante */
 .cursor-tag {
     position: absolute;
-    bottom: -28px;
-    right: -25px;
+    bottom: -42px;
+    right: -35px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -300,7 +299,7 @@ body {
 /* Barra de Ferramentas logo abaixo do título central */
 .toolbar-dock {
     position: relative;
-    margin-top: 32px;
+    margin-top: 44px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 14px;
@@ -437,14 +436,14 @@ body {
 }
 
 .icon-html {
-    top: 46%;
+    top: 50%;
     left: 16%;
     animation-duration: 5.1s;
     animation-delay: 0.4s;
 }
 
 .icon-photoshop {
-    bottom: 14%;
+    bottom: 12%;
     left: 7%;
     animation-duration: 5.6s;
     animation-delay: 0.6s;
@@ -458,14 +457,14 @@ body {
 }
 
 .icon-canva {
-    top: 44%;
+    top: 46%;
     right: 16%;
     animation-duration: 6s;
     animation-delay: 0.9s;
 }
 
 .icon-capcut {
-    bottom: 15%;
+    bottom: 13%;
     right: 7%;
     animation-duration: 4.6s;
     animation-delay: 1.2s;
