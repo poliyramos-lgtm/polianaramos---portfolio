@@ -28,33 +28,34 @@ body {
     user-select: none;
 }
 
-/* Menu Fixo Superior */
+/* Menu Fixo Superior no mesmo azul do fundo */
 .top-navbar {
     position: fixed;
     top: 0;
     left: 0;
     width: 100%;
     height: 64px;
-    padding: 0 40px;
+    padding: 0 24px;
     background-color: var(--bg-blue);
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
+    gap: 16px;
     z-index: 100;
 }
 
 .nav-links {
     display: flex;
     align-items: center;
-    gap: 28px;
+    gap: 16px;
 }
 
 .nav-links a,
 .nav-action-btn {
     color: #f3f4f6;
     text-decoration: none;
-    font-size: 0.9rem;
+    font-size: 0.85rem;
     font-weight: 500;
     background: transparent;
     border: none;
@@ -73,7 +74,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 24px;
+    gap: 12px;
 }
 
 /* Fundo em Grid (Blueprint) em toda a página */
@@ -89,8 +90,8 @@ body {
     position: relative;
     width: 100%;
     min-height: 100vh;
-    padding-top: 118px;
-    padding-bottom: 80px;
+    padding-top: 84px;
+    padding-bottom: 36px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -101,8 +102,8 @@ body {
 .hero-frame {
     position: relative;
     border: 3px dashed var(--text-white);
-    padding: 50px 80px;
-    margin-bottom: 16px;
+    padding: 36px 64px;
+    margin-bottom: 8px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -130,7 +131,7 @@ body {
 .hero-title {
     font-family: 'Montserrat', sans-serif;
     font-weight: 900;
-    font-size: clamp(4.5rem, 11.5vw, 9.5rem);
+    font-size: clamp(4rem, 10.5vw, 8.5rem);
     line-height: 0.88;
     letter-spacing: -0.04em;
     text-align: center;
@@ -142,13 +143,13 @@ body {
 /* Card Flutuante Superior Direito */
 .floating-menu {
     position: absolute;
-    top: -68px;
+    top: -54px;
     right: -65px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 12px;
-    padding: 8px;
-    width: 250px;
+    padding: 8px 12px;
+    width: 265px;
     box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
     z-index: 10;
     pointer-events: none;
@@ -197,8 +198,8 @@ body {
 /* Card Inferior Esquerdo - 2026 Edition */
 .edition-card {
     position: absolute;
-    bottom: -35px;
-    left: -55px;
+    bottom: -18px;
+    left: -36px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 12px;
@@ -256,8 +257,8 @@ body {
 /* Cursor Multiplayer Flutuante */
 .cursor-tag {
     position: absolute;
-    bottom: -42px;
-    right: -35px;
+    bottom: -22px;
+    right: -22px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -299,7 +300,7 @@ body {
 /* Barra de Ferramentas logo abaixo do título central */
 .toolbar-dock {
     position: relative;
-    margin-top: 44px;
+    margin-top: 24px;
     background-color: var(--ui-dark);
     border: 1px solid var(--ui-border);
     border-radius: 14px;
@@ -436,14 +437,14 @@ body {
 }
 
 .icon-html {
-    top: 50%;
+    top: 46%;
     left: 16%;
     animation-duration: 5.1s;
     animation-delay: 0.4s;
 }
 
 .icon-photoshop {
-    bottom: 12%;
+    bottom: 18%;
     left: 7%;
     animation-duration: 5.6s;
     animation-delay: 0.6s;
@@ -457,14 +458,14 @@ body {
 }
 
 .icon-canva {
-    top: 46%;
+    top: 44%;
     right: 16%;
     animation-duration: 6s;
     animation-delay: 0.9s;
 }
 
 .icon-capcut {
-    bottom: 13%;
+    bottom: 18%;
     right: 7%;
     animation-duration: 4.6s;
     animation-delay: 1.2s;
